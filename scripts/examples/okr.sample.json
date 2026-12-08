@@ -1,0 +1,50 @@
+{
+  "period": "Q3",
+  "team": "Field Service",
+  "objectives": [
+    {
+      "text": "Technicians arrive at jobs prepared and leave them closed out",
+      "confidence": 6,
+      "checkin": "weekly, 15 minutes, objective owner leads",
+      "key_results": [
+        {
+          "text": "First-visit fix rate rises from 61% to 75% of service calls within 90 days",
+          "baseline": "61%",
+          "target": "75%",
+          "owner": "Head of Field Operations"
+        },
+        {
+          "text": "Repeat visits within 14 days fall from 18 to 10 per 100 jobs by quarter end",
+          "baseline": "18 per 100 jobs",
+          "target": "10 per 100 jobs",
+          "owner": "Service Quality Lead"
+        },
+        {
+          "text": "Median time from job close to invoice drops from 9 days to 2 days",
+          "baseline": "9 days",
+          "target": "2 days",
+          "owner": "Finance Operations Manager"
+        }
+      ]
+    },
+    {
+      "text": "Customers trust the schedule they are given",
+      "confidence": 4,
+      "checkin": "fortnightly, 30 minutes, objective owner leads",
+      "key_results": [
+        {
+          "text": "Arrival windows kept within the promised 2-hour slot rise from 72% to 90% of visits",
+          "baseline": "72%",
+          "target": "90%",
+          "owner": "Dispatch Manager"
+        },
+        {
+          "text": "Post-visit survey score rises from 6.1 to 8.0 average",
+          "baseline": 6.1,
+          "target": 8.0,
+          "owner": "Customer Experience Lead"
+        }
+      ]
+    }
+  ]
+}
